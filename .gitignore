@@ -22,3 +22,6 @@ packages/**/.turbo
 CHANGELOG-*.md
 *.mdx
 build-storybook.log
+
+# Claude Code local configurations (may contain credentials)
+.claude/
